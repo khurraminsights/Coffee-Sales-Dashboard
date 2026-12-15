@@ -1,5 +1,12 @@
-#  Coffee Sales Analysis Dashboard – Excel Business Intelligence
+# Coffee sales · Markets and repeat customers
 
+The Excel dashboard tracks coffee purchases from 2019 to 2022. Compare market totals with top-customer sales to see where a few buyers may account for a large share. The repository includes a static preview.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [Coffee sales dashboard.JPG](./Coffee%20sales%20dashboard.JPG)
 
 ![cofee](https://github.com/user-attachments/assets/dbf9d88e-6962-46db-8c61-eb32376577f1)
 
@@ -142,26 +149,12 @@ Coffee sales leadership had no centralized tool to answer:
 
 ---
 
-##  Repository Structure
-```
-📂 Coffee-Sales-Dashboard
-├── 📊 Coffee_Sales_Dashboard.xlsx     — Interactive Excel dashboard
-├── 📄 Coffee_Sales_Data.csv           — Raw 4-year sales dataset
-├── 🖼️  Coffee Sales Dashboard.jpg      — Dashboard preview screenshot
-└── 📄 README.md                       — Project documentation
-```
-
----
-
 ## About
 
 **Khurram Naveed** — Data Analyst specializing in Excel, SQL, Power BI, and business intelligence.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/khurramnaveed3233)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/Khurramnaveed3233)
-[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:khurramnaveed4545@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/khurram-naveed-0083851aa)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/khurraminsights)
+[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:khurramnaveeddddd@gmail.com)
 
 ---
-
->  *This project demonstrates that Microsoft Excel, when used with Pivot Tables, dynamic charts, and slicers, is a powerful business intelligence tool. By analyzing 4 years of coffee sales data across 3 countries, this dashboard delivers the geographic, customer, and product insights needed to drive sustainable revenue growth.*
-
